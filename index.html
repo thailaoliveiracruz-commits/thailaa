@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Do Milho à Música</title>
+
+<style>
+    body{
+        margin:0;
+        font-family: 'Segoe UI', sans-serif;
+        background:#0f172a;
+        color:white;
+    }
+
+    /* TOPO */
+    header{
+        text-align:center;
+        padding:60px 20px;
+        background: linear-gradient(135deg, #22c55e, #16a34a);
+    }
+
+    header h1{
+        margin:0;
+        font-size:40px;
+    }
+
+    header p{
+        margin-top:10px;
+        font-size:18px;
+        opacity:0.9;
+    }
+
+    /* CONTAINER */
+    .container{
+        max-width:1000px;
+        margin:auto;
+        padding:20px;
+    }
+
+    /* CARDS */
+    .card{
+        background:#1e293b;
+        margin:20px 0;
+        padding:25px;
+        border-radius:15px;
+        box-shadow:0 10px 20px rgba(0,0,0,0.3);
+        transition:0.3s;
+    }
+
+    .card:hover{
+        transform: translateY(-5px);
+    }
+
+    h2{
+        color:#4ade80;
+    }
+
+    /* BOTÃO */
+    button{
+        background:#facc15;
+        border:none;
+        padding:12px 18px;
+        border-radius:10px;
+        font-weight:bold;
+        cursor:pointer;
+        transition:0.3s;
+    }
+
+    button:hover{
+        background:#eab308;
+    }
+
+    /* INFO EXTRA */
+    #info{
+        display:none;
+        margin-top:15px;
+        padding:15px;
+        background:#0f172a;
+        border-left:4px solid #4ade80;
+    }
+
+    /* RODAPÉ */
+    footer{
+        text-align:center;
+        padding:20px;
+        margin-top:30px;
+        background:#020617;
+        color:#94a3b8;
+    }
+
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>🌽 Do Milho à Música 🎶</h1>
+    <p>Ciência, sustentabilidade e criatividade em um só projeto</p>
+</header>
+
+<div class="container">
+
+    <div class="card">
+        <h2>🌱 O problema</h2>
+        <p>
+            O excesso de plástico no mundo causa poluição e danos ao meio ambiente.
+            Muitos materiais também são descartados sem reutilização.
+        </p>
+    </div>
+
+    <div class="card">
+        <h2>💡 A solução</h2>
+        <p>
+            Usar o milho para criar bioplástico sustentável e reaproveitar esse material
+            na construção de instrumentos musicais criativos.
+        </p>
+
+        <button onclick="mostrar()">Ver ingredientes do bioplástico</button>
+
+        <div id="info">
+            🌽 Amido de milho<br>
+            💧 Água<br>
+            🍶 Vinagre<br>
+            🧴 Glicerina<br><br>
+            ♻️ Mistura simples que pode virar material sustentável!
+        </div>
+    </div>
+
+    <div class="card">
+        <h2>🎶 Aplicação musical</h2>
+        <p>
+            Com o bioplástico, é possível criar chocalhos, tambores e outros instrumentos
+            que ajudam no aprendizado musical e na sustentabilidade.
+        </p>
+    </div>
+
+</div>
+
+<footer>
+    © 2026 Projeto Agrinho | Desenvolvido por Thaila
+</footer>
+
+<script>
+function mostrar(){
+    let info = document.getElementById("info");
+
+    if(info.style.display === "block"){
+        info.style.display = "none";
+    } else {
+        info.style.display = "block";
+    }
+}
+</script>
+
+</body>
+</html>
